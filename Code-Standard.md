@@ -1,1 +1,1 @@
-//To-Do
+Wir nehmen den Default-PHPStorm-Codestyle.
