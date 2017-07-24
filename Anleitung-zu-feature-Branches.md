@@ -1,0 +1,1 @@
+Jedes Unterteam eröffnet einen neuen Feature-Branch auf dem gepusht wird. Ist man der Meinung einen größeren Teil erledigt zu haben, kann man einen Pull-Request für den Master-branch stellen. Davor umbedingt den Masterbranch in seinen Feature-Branch mergen und evtl. Konflikte lösen.
