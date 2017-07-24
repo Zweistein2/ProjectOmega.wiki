@@ -11,3 +11,6 @@ Passwort: deaktiviert
 
 ## User
 root
+
+## DB-User
+root
