@@ -15,3 +15,5 @@ Pub-Key
 |Name|Host|PW|Rechte|
 |--------|--------|---------|------------|
 |dev|alle|dev|alle|
+|selecter|localhost|BZrMjZcV|nur select|
+
