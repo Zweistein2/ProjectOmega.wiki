@@ -1,5 +1,5 @@
 Domäne: b3.intern  
-DSRM-Passwort: Jq?158PZXb 
+DSRM-Passwort: Jq?158PZXb   
 NetBIOS-Domänenname: B3  
 Administrator-Passwort: TM!=5369zpC  
 
