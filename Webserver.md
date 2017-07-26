@@ -16,4 +16,5 @@ Pub-Key
 |--------|--------|---------|------------|
 |dev|alle|dev|alle|
 |selecter|localhost|BZrMjZcV|nur select|
+|dontDel|localhost|6jP73Zj2|alles außer löschen|
 
