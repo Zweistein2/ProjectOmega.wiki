@@ -12,4 +12,6 @@ Passwort: deaktiviert
 Pub-Key
 
 ## DB-User
-dev
+|Name|Host|PW|Rechte|
+|--------|--------|---------|------------|
+|dev|alle|dev|alle|
