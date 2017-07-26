@@ -10,8 +10,5 @@ Jenkins 2.7.1
 Port: 54896  
 Passwort: deaktiviert
 
-## User
-dev
-
 ## DB-User
 dev
