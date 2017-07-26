@@ -1,0 +1,5 @@
+
+Schritt 1: Auswahl einer Geräteart <br>
+Schritt 2: Alle Geräte auswählen die ausgemustert werden sollen <br>
+Schritt 3: Auf den Button „Ausmustern“ klicken <br>
+Schritt 4: Ausmustern bestätigen <br>
