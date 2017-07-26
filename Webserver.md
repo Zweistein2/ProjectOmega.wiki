@@ -14,6 +14,7 @@ Pub-Key
 ## DB-User
 |Name|Host|PW|Rechte|
 |--------|--------|---------|------------|
+|root|localhost|Obi1Hud8|alle|
 |dev|alle|dev|alle|
 |selecter|localhost|BZrMjZcV|nur select|
 |dontDel|localhost|6jP73Zj2|alles außer löschen|
