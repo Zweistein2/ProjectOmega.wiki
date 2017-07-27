@@ -12,6 +12,8 @@ Administrator-Passwort: TM!=5369zpC
 |Lehrer|k.main@b3.intern |  A!12345| 
 |Schüler|clientschüler@b3.intern |  schülerA!|  
 
+| Gruppen mit Benutzern:| Benutzer| Passwort|
+|-----------------------|-------------------------|---------|
 |Systembetreuung|s.meier@b3.intern |1234A!5 |
 |Lehrer| j.baum@b3.intern |123A!45 |
   
