@@ -1,7 +1,3 @@
-Speisekarte:
-
-http://asiaküche-fürth.de/wp-content/plugins/download-attachments/includes/download.php?id=142
-
 
 Speisekarte:
 
